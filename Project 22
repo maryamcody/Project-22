@@ -1,0 +1,53 @@
+<html>
+    <head>
+        <style>
+            body{
+                background:radial-gradient(hsl(24, 100%, 71%));
+                 justify-content: center;
+                 display: flex;
+                 font-family: Arial, sans-serif;
+                
+            }
+           .container{
+                    background: hsl(24, 100%, 83%);
+                    border-radius: 40px;
+                    box-shadow:0 9px 20px rgb(24, 23, 23);
+                    padding: 40px;
+                    max-width: 400px;
+                    text-align: center;
+            }
+            .text{
+                color: rgb(145, 74, 41);
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="text">
+               <h2>Sum of Arguments and Math Objects</h2>
+            
+            <p id="demo"></p>
+            
+        <script>
+            function sumAll(){
+                var sum=0;
+                for(let i=0; i<arguments.length; i++){
+                 if(arguments[i]>sum);
+                 sum =arguments[i]
+                }
+                return sum;
+            }
+                
+                document.getElementById("demo").innerHTML=sumAll(134,465,87,136,100);
+                var value= Math.sin(74);
+                document.write("Sin 74 is : " + value +"<br>");
+                var value1= Math.cos(74);
+                document.write ("Cos 74 is :"+ value1 + "<br>");
+                var value2 = Math.tan(74);
+                document.write ("Tan 74 is :" + value2 + "<br>");
+                
+        </script>
+            </div>
+        </div>
+    </body>
+</html>
